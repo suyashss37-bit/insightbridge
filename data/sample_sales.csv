@@ -1,0 +1,6 @@
+order_id,order_date,region,product,category,quantity,revenue
+ORD-101,2026-04-02,west,Cloud Monitor Pro,Software,3,1500.00
+ORD-102,2026-04-15,east,DataSync API Gateway,Automation,2,2400.00
+ORD-103,2026-05-08,west,AI Ticket Router,AI Solutions,4,3200.00
+ORD-104,2026-06-11,south,Cloud Monitor Pro,Software,1,500.00
+ORD-105,2026-07-19,north,Workflow Builder,Automation,2,1800.00
